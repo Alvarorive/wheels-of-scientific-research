@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Si utiliza este Atlas metodológico en su investigación, por favor cítelo según los metadatos siguientes."
+title: "Atlas taxonomia interactiva de la investigación científica en tres capas: ruedas cuantitativa, cualitativa, mixta, diseños polimorfos y auditoría doctoral [Wheels of Scientific Research: 3-Layer Architecture]"
+type: software
+version: "14.1"
+doi: "10.5281/zenodo.24909601"
+date-released: "2026-12-06"
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+authors:
+  - family-names: "Riveira Cantillo"
+    given-names: "Álvaro"
+    orcid: "https://orcid.org/0009-0007-4306-4337"
+    affiliation: "Universidad de Investigación Internacional de México"
+    website: "https://www.linkedin.com/in/alvaro-javier-riveira-35ba41175/"
+keywords:
+  - metodología de la investigación
+  - research methodology
+  - epistemología
+  - epistemology
+  - diseños polimorfos
+  - mixed methods
+  - auditoría doctoral
+  - scientific research
